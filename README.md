@@ -44,7 +44,7 @@ Ushbu loyiha Django framework yordamida ishlab chiqilgan va quyidagi ilovalardan
 ### 1️⃣ Repozitoriyani klonlash
 
 ```bash
-    git clone https://github.com/diyorjonmaripov0808-debug/online_shop.git
+    git clone https://github.com/diyorjonmaripov/online-shop-api.git
     cd online_shop_api
 ```
 
