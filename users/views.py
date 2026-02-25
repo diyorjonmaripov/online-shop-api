@@ -11,10 +11,9 @@ from rest_framework_simplejwt.exceptions import TokenError
 from rest_framework_simplejwt.tokens import RefreshToken
 from rest_framework_simplejwt.views import TokenObtainPairView, TokenRefreshView
 from rest_framework import status
-
 from shared.utility import send_email, email_or_phone
 from users.models import User, VIA_EMAIL, VIA_PHONE, DONE, CLIENT, CODE_VERIFIED
-from users.serializers import SignUpSerializer, UserChangeInfoSerializer, UserPhotoSerializer, ResetPasswordSerializer, \
+from users.serializers import SignUpSerializer, UserChangeInfoSerializer, UserPhotoSerializer, ResetPasswordSerializer,\
     LoginSerializer, LoginRefreshSerializer, LogoutSerializer, ForgotPasswordSerializer, UserProfileSerializer, \
     VerifyCodeSerializer
 
